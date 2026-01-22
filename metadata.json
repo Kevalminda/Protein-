@@ -1,0 +1,8 @@
+
+{
+  "name": "137g Protein Architect",
+  "description": "A high-performance protein tracker for Indian vegetarians at AITR, targeting a strict 137g daily protein goal using Gemini vision analysis.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
